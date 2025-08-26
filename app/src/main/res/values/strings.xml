@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Press To Go Back</string>
+
+    <string name="accessibility_service_description">
+        Provides a quick shortcut to trigger the Back action on your watch.
+    </string>
+
+    <string name="accessibility_service_summary">
+        Allows the app to perform the Back action when launched from a shortcut.
+    </string>
+</resources>
